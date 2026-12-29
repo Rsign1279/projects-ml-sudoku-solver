@@ -1,0 +1,6 @@
+jupyter
+keras
+matplotlib
+numpy
+opencv-python
+tensorflow
